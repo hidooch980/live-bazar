@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T13:33:51Z",
+  "timestamp": "2026-12-17T18:43:57Z",
   "source": "github-actions-static-snapshot",
   "status": "SNAPSHOT",
   "quotes": {
@@ -9,11 +9,11 @@
       "name": "Bitcoin",
       "nameFa": "بیت‌کوین",
       "category": "crypto",
-      "price": 45481,
-      "changePercent": 3.764337205805166,
+      "price": 46100,
+      "changePercent": 7.471725781289332,
       "unit": "",
       "currency": "USD",
-      "timestamp": "2026-12-17T13:33:28Z",
+      "timestamp": "2026-12-17T18:43:06Z",
       "source": "CoinGecko",
       "status": "LIVE",
       "confidence": 1.0
@@ -24,11 +24,11 @@
       "name": "Ethereum",
       "nameFa": "اتریوم",
       "category": "crypto",
-      "price": 1436.17,
-      "changePercent": 4.810480435071953,
+      "price": 1486.97,
+      "changePercent": 12.299659468531262,
       "unit": "",
       "currency": "USD",
-      "timestamp": "2026-12-17T13:33:28Z",
+      "timestamp": "2026-12-17T18:42:56Z",
       "source": "CoinGecko",
       "status": "LIVE",
       "confidence": 1.0
@@ -39,11 +39,11 @@
       "name": "Tether",
       "nameFa": "تتر",
       "category": "crypto",
-      "price": 0.999176,
-      "changePercent": 0.010243653415120789,
+      "price": 0.999303,
+      "changePercent": 0.013090446262481873,
       "unit": "",
       "currency": "USD",
-      "timestamp": "2026-12-17T13:33:28Z",
+      "timestamp": "2026-12-17T18:42:56Z",
       "source": "CoinGecko",
       "status": "LIVE",
       "confidence": 1.0
@@ -168,7 +168,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:58Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_eur": {
@@ -183,7 +183,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:57Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_aed": {
@@ -198,7 +198,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:57Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_gbp": {
@@ -213,7 +213,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:57Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_try": {
@@ -258,7 +258,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:56Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "gold_24k": {
@@ -273,7 +273,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:56Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "mesghal": {
@@ -288,7 +288,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:58Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "xau_usd": {
@@ -297,11 +297,11 @@
       "name": "Gold Ounce / USD",
       "nameFa": "انس جهانی طلا",
       "category": "gold",
-      "price": 3690.25,
-      "changePercent": 1.17,
+      "price": 3707.37,
+      "changePercent": 1.64,
       "unit": "اونس",
       "currency": "USD",
-      "timestamp": "2026-12-17T13:29:43Z",
+      "timestamp": "2026-12-17T18:38:56Z",
       "source": "TGJU",
       "status": "LIVE",
       "confidence": 1.0
@@ -312,11 +312,11 @@
       "name": "Silver Ounce / USD",
       "nameFa": "انس جهانی نقره",
       "category": "gold",
-      "price": 43.76,
-      "changePercent": 3.48,
+      "price": 43.44,
+      "changePercent": 2.72,
       "unit": "اونس",
       "currency": "USD",
-      "timestamp": "2026-12-17T13:31:24Z",
+      "timestamp": "2026-12-17T18:38:49Z",
       "source": "TGJU",
       "status": "LIVE",
       "confidence": 1.0
@@ -333,7 +333,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:58Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "coin_bahar": {
@@ -348,7 +348,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:58Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "coin_half": {
@@ -408,7 +408,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:57Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_aud": {
@@ -423,7 +423,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:57Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_chf": {
@@ -438,7 +438,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:57Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_jpy": {
@@ -453,7 +453,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:57Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_rub": {
@@ -468,7 +468,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:57Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_iqd": {
@@ -498,7 +498,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:34Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "usdt_irt": {
@@ -507,11 +507,11 @@
       "name": "Tether in Toman",
       "nameFa": "تتر (تومان) — ۲۴ ساعته",
       "category": "iranianCurrency",
-      "price": 294007.0,
-      "changePercent": -0.98,
+      "price": 293907.0,
+      "changePercent": -1.01,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-17T13:33:29Z",
+      "timestamp": "2026-12-17T18:43:43Z",
       "source": "TGJU",
       "status": "LIVE",
       "confidence": 1.0
@@ -528,7 +528,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:58Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "coin_emami_retail": {
@@ -543,7 +543,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:47Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "coin_half_bubble": {
@@ -558,7 +558,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:56Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "coin_quarter_bubble": {
@@ -573,7 +573,7 @@
       "currency": "IRR",
       "timestamp": "2026-12-17T13:29:56Z",
       "source": "TGJU",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "bourse_index": {
@@ -597,11 +597,11 @@
       "name": "Brent crude",
       "nameFa": "نفت برنت",
       "category": "commodity",
-      "price": 88.95,
-      "changePercent": 2.73,
+      "price": 89.1,
+      "changePercent": 2.9,
       "unit": "بشکه",
       "currency": "USD",
-      "timestamp": "2026-12-17T13:31:27Z",
+      "timestamp": "2026-12-17T18:41:21Z",
       "source": "TGJU",
       "status": "LIVE",
       "confidence": 1.0
