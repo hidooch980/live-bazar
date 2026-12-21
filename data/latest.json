@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T22:03:42Z",
+  "timestamp": "2026-12-21T01:23:45Z",
   "source": "github-actions-static-snapshot",
   "status": "SNAPSHOT",
   "quotes": {
@@ -9,11 +9,11 @@
       "name": "Bitcoin",
       "nameFa": "بیت‌کوین",
       "category": "crypto",
-      "price": 46426,
-      "changePercent": -1.3805880571655242,
+      "price": 45884,
+      "changePercent": -2.220918554734257,
       "unit": "",
       "currency": "USD",
-      "timestamp": "2026-12-20T22:03:25Z",
+      "timestamp": "2026-12-21T01:23:25Z",
       "source": "CoinGecko",
       "status": "LIVE",
       "confidence": 1.0
@@ -24,11 +24,11 @@
       "name": "Ethereum",
       "nameFa": "اتریوم",
       "category": "crypto",
-      "price": 1538.08,
-      "changePercent": -1.145464122664796,
+      "price": 1516.74,
+      "changePercent": -2.8988369905631854,
       "unit": "",
       "currency": "USD",
-      "timestamp": "2026-12-20T22:03:25Z",
+      "timestamp": "2026-12-21T01:23:16Z",
       "source": "CoinGecko",
       "status": "LIVE",
       "confidence": 1.0
@@ -39,11 +39,11 @@
       "name": "Tether",
       "nameFa": "تتر",
       "category": "crypto",
-      "price": 0.999605,
-      "changePercent": 0.018136198515230118,
+      "price": 0.999619,
+      "changePercent": 0.02053371762964946,
       "unit": "",
       "currency": "USD",
-      "timestamp": "2026-12-20T22:03:25Z",
+      "timestamp": "2026-12-21T01:23:25Z",
       "source": "CoinGecko",
       "status": "LIVE",
       "confidence": 1.0
@@ -52,10 +52,10 @@
       "id": "fx_eur",
       "symbol": "EUR",
       "category": "currency",
-      "price": 1.06882712,
+      "price": 1.06831101,
       "unit": "",
       "currency": "EUR",
-      "timestamp": "2026-12-20T00:02:31Z",
+      "timestamp": "2026-12-21T00:02:31Z",
       "source": "ExchangeRate-API",
       "status": "STALE",
       "confidence": 1.0
@@ -64,10 +64,10 @@
       "id": "fx_gbp",
       "symbol": "GBP",
       "category": "currency",
-      "price": 1.27768422,
+      "price": 1.27823787,
       "unit": "",
       "currency": "GBP",
-      "timestamp": "2026-12-20T00:02:31Z",
+      "timestamp": "2026-12-21T00:02:31Z",
       "source": "ExchangeRate-API",
       "status": "STALE",
       "confidence": 1.0
@@ -79,7 +79,7 @@
       "price": 0.27229408,
       "unit": "",
       "currency": "AED",
-      "timestamp": "2026-12-20T00:02:31Z",
+      "timestamp": "2026-12-21T00:02:31Z",
       "source": "ExchangeRate-API",
       "status": "STALE",
       "confidence": 1.0
@@ -88,10 +88,10 @@
       "id": "fx_try",
       "symbol": "TRY",
       "category": "currency",
-      "price": 0.01945985,
+      "price": 0.01946078,
       "unit": "",
       "currency": "TRY",
-      "timestamp": "2026-12-20T00:02:31Z",
+      "timestamp": "2026-12-21T00:02:31Z",
       "source": "ExchangeRate-API",
       "status": "STALE",
       "confidence": 1.0
@@ -100,10 +100,10 @@
       "id": "fx_cny",
       "symbol": "CNY",
       "category": "currency",
-      "price": 0.14895322,
+      "price": 0.14906709,
       "unit": "",
       "currency": "CNY",
-      "timestamp": "2026-12-20T00:02:31Z",
+      "timestamp": "2026-12-21T00:02:31Z",
       "source": "ExchangeRate-API",
       "status": "STALE",
       "confidence": 1.0
@@ -112,10 +112,10 @@
       "id": "fx_cad",
       "symbol": "CAD",
       "category": "currency",
-      "price": 0.6932361,
+      "price": 0.6936583,
       "unit": "",
       "currency": "CAD",
-      "timestamp": "2026-12-20T00:02:31Z",
+      "timestamp": "2026-12-21T00:02:31Z",
       "source": "ExchangeRate-API",
       "status": "STALE",
       "confidence": 1.0
@@ -124,10 +124,10 @@
       "id": "fx_aud",
       "symbol": "AUD",
       "category": "currency",
-      "price": 0.64592056,
+      "price": 0.64642119,
       "unit": "",
       "currency": "AUD",
-      "timestamp": "2026-12-20T00:02:31Z",
+      "timestamp": "2026-12-21T00:02:31Z",
       "source": "ExchangeRate-API",
       "status": "STALE",
       "confidence": 1.0
@@ -136,10 +136,10 @@
       "id": "fx_chf",
       "symbol": "CHF",
       "category": "currency",
-      "price": 1.15097845,
+      "price": 1.15152053,
       "unit": "",
       "currency": "CHF",
-      "timestamp": "2026-12-20T00:02:31Z",
+      "timestamp": "2026-12-21T00:02:31Z",
       "source": "ExchangeRate-API",
       "status": "STALE",
       "confidence": 1.0
@@ -148,10 +148,10 @@
       "id": "fx_jpy",
       "symbol": "JPY",
       "category": "currency",
-      "price": 0.00618382,
+      "price": 0.00618624,
       "unit": "",
       "currency": "JPY",
-      "timestamp": "2026-12-20T00:02:31Z",
+      "timestamp": "2026-12-21T00:02:31Z",
       "source": "ExchangeRate-API",
       "status": "STALE",
       "confidence": 1.0
@@ -166,7 +166,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:45Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -181,7 +181,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:27:54Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -196,7 +196,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:44Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -211,7 +211,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:44Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -226,7 +226,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:27:58Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -241,7 +241,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:27:58Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -256,7 +256,7 @@
       "changePercent": 0.0,
       "unit": "گرم",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:40Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -271,7 +271,7 @@
       "changePercent": 0.0,
       "unit": "گرم",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:40Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -286,7 +286,7 @@
       "changePercent": 0.0,
       "unit": "مثقال",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:54Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -331,7 +331,7 @@
       "changePercent": 0.0,
       "unit": "عدد",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:56Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -346,7 +346,7 @@
       "changePercent": 0.0,
       "unit": "عدد",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:55Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -361,7 +361,7 @@
       "changePercent": 0.0,
       "unit": "عدد",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:55Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -376,7 +376,7 @@
       "changePercent": 0.0,
       "unit": "عدد",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:55Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -391,7 +391,7 @@
       "changePercent": 0.0,
       "unit": "عدد",
       "currency": "IRR",
-      "timestamp": "2026-12-20T07:50:37Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -406,7 +406,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:25:58Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -421,7 +421,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:27:57Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -436,7 +436,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:27:58Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -451,7 +451,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:44Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -466,7 +466,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:27:56Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -481,7 +481,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:25:57Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -496,7 +496,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:27:57Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -511,7 +511,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T19:56:37Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -526,7 +526,7 @@
       "changePercent": 0.0,
       "unit": "مثقال",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:58Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -541,7 +541,7 @@
       "changePercent": 0.0,
       "unit": "عدد",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:54Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -556,7 +556,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:42Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
@@ -571,7 +571,7 @@
       "changePercent": 0.0,
       "unit": "تومان",
       "currency": "IRR",
-      "timestamp": "2026-12-20T16:29:43Z",
+      "timestamp": "2026-12-19T20:30:00Z",
       "source": "TGJU",
       "status": "STALE",
       "confidence": 1.0
