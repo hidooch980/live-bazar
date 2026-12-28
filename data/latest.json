@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T00:22:25Z",
+  "timestamp": "2026-12-28T07:04:45Z",
   "source": "github-actions-static-snapshot",
   "status": "SNAPSHOT",
   "quotes": {
@@ -9,11 +9,11 @@
       "name": "Bitcoin",
       "nameFa": "بیت‌کوین",
       "category": "crypto",
-      "price": 49225,
-      "changePercent": -0.3685393784767694,
+      "price": 48367,
+      "changePercent": -2.0365839749771983,
       "unit": "",
       "currency": "USD",
-      "timestamp": "2026-12-28T00:21:35Z",
+      "timestamp": "2026-12-28T07:04:30Z",
       "source": "CoinGecko",
       "status": "LIVE",
       "confidence": 1.0
@@ -24,11 +24,11 @@
       "name": "Ethereum",
       "nameFa": "اتریوم",
       "category": "crypto",
-      "price": 1578.27,
-      "changePercent": -0.17839060419734928,
+      "price": 1547.61,
+      "changePercent": -2.3053050406348268,
       "unit": "",
       "currency": "USD",
-      "timestamp": "2026-12-28T00:21:54Z",
+      "timestamp": "2026-12-28T07:04:30Z",
       "source": "CoinGecko",
       "status": "LIVE",
       "confidence": 1.0
@@ -39,11 +39,11 @@
       "name": "Tether",
       "nameFa": "تتر",
       "category": "crypto",
-      "price": 0.999507,
-      "changePercent": 0.02797888818704062,
+      "price": 0.999339,
+      "changePercent": 0.0030497944181554076,
       "unit": "",
       "currency": "USD",
-      "timestamp": "2026-12-28T00:21:35Z",
+      "timestamp": "2026-12-28T07:04:30Z",
       "source": "CoinGecko",
       "status": "LIVE",
       "confidence": 1.0
@@ -57,7 +57,7 @@
       "currency": "EUR",
       "timestamp": "2026-12-28T00:02:31Z",
       "source": "ExchangeRate-API",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "fx_gbp": {
@@ -69,7 +69,7 @@
       "currency": "GBP",
       "timestamp": "2026-12-28T00:02:31Z",
       "source": "ExchangeRate-API",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "fx_aed": {
@@ -81,7 +81,7 @@
       "currency": "AED",
       "timestamp": "2026-12-28T00:02:31Z",
       "source": "ExchangeRate-API",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "fx_try": {
@@ -93,7 +93,7 @@
       "currency": "TRY",
       "timestamp": "2026-12-28T00:02:31Z",
       "source": "ExchangeRate-API",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "fx_cny": {
@@ -105,7 +105,7 @@
       "currency": "CNY",
       "timestamp": "2026-12-28T00:02:31Z",
       "source": "ExchangeRate-API",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "fx_cad": {
@@ -117,7 +117,7 @@
       "currency": "CAD",
       "timestamp": "2026-12-28T00:02:31Z",
       "source": "ExchangeRate-API",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "fx_aud": {
@@ -129,7 +129,7 @@
       "currency": "AUD",
       "timestamp": "2026-12-28T00:02:31Z",
       "source": "ExchangeRate-API",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "fx_chf": {
@@ -141,7 +141,7 @@
       "currency": "CHF",
       "timestamp": "2026-12-28T00:02:31Z",
       "source": "ExchangeRate-API",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "fx_jpy": {
@@ -153,7 +153,7 @@
       "currency": "JPY",
       "timestamp": "2026-12-28T00:02:31Z",
       "source": "ExchangeRate-API",
-      "status": "LIVE",
+      "status": "STALE",
       "confidence": 1.0
     },
     "ir_usd": {
@@ -297,11 +297,11 @@
       "name": "Gold Ounce / USD",
       "nameFa": "انس جهانی طلا",
       "category": "gold",
-      "price": 3619.37,
-      "changePercent": -0.53,
+      "price": 3605.49,
+      "changePercent": -0.92,
       "unit": "اونس",
       "currency": "USD",
-      "timestamp": "2026-12-28T00:17:44Z",
+      "timestamp": "2026-12-28T07:04:25Z",
       "source": "TGJU",
       "status": "LIVE",
       "confidence": 1.0
@@ -312,11 +312,11 @@
       "name": "Silver Ounce / USD",
       "nameFa": "انس جهانی نقره",
       "category": "gold",
-      "price": 42.51,
-      "changePercent": 0.14,
+      "price": 41.98,
+      "changePercent": -1.12,
       "unit": "اونس",
       "currency": "USD",
-      "timestamp": "2026-12-28T00:20:54Z",
+      "timestamp": "2026-12-28T07:04:25Z",
       "source": "TGJU",
       "status": "LIVE",
       "confidence": 1.0
@@ -597,11 +597,11 @@
       "name": "Brent crude",
       "nameFa": "نفت برنت",
       "category": "commodity",
-      "price": 89.84,
-      "changePercent": -1.07,
+      "price": 90.73,
+      "changePercent": -0.08,
       "unit": "بشکه",
       "currency": "USD",
-      "timestamp": "2026-12-28T00:20:44Z",
+      "timestamp": "2026-12-28T07:04:25Z",
       "source": "TGJU",
       "status": "LIVE",
       "confidence": 1.0
